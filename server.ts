@@ -3,7 +3,7 @@ import path from "path";
 import fs from "fs";
 import * as XLSX from "xlsx";
 import { GoogleGenAI, Type } from "@google/genai";
-import { Candidate, MatchResult, JobDescription, SystemLog, PipelineProgress } from "./src/types.js";
+import { Candidate, MatchResult, JobDescription, SystemLog, PipelineProgress } from "./src/types";
 
 // Initialize Express app
 const app = express();
@@ -1058,4 +1058,10 @@ async function startServer() {
   });
 }
 
-startServer();
+// Export the app for Vercel
+export default app;
+
+// Only start the server if this file is run directly
+if (typeof process !== 'undefined' && process.argv[1] === import.meta.url?.slice(7)) {
+  startServer();
+}
