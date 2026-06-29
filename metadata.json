@@ -1,0 +1,6 @@
+{
+  "name": "Candidate Discovery Platform",
+  "description": "An intelligent AI-powered Candidate Discovery Platform featuring semantic similarity matching, multi-criteria weighted scoring, and automated Excel export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
